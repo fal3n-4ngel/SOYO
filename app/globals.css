@@ -9,53 +9,52 @@
  * ------------------------------------------------------------------ */
 
 :root {
-  /* Warm off-white rather than neutral grey — matches a paper/cream backdrop
-     instead of a cold "app" grey. */
-  --bg: #f7f6f1;
+  /* Continuum-calm warm paper & crisp white surface palette */
+  --bg: #f4f4f2;
   --bg-elevated: #ffffff;
-  --bg-sunken: #efeee7;
-  --bg-inset: #f1f0e9;
+  --bg-sunken: #eaeae6;
+  --bg-inset: #f0f0ec;
 
   --fg: #111110;
   --fg-muted: #6b6a63;
-  --fg-subtle: #9c9b93;
+  --fg-subtle: #96948c;
 
-  --border: #e3e1d7;
-  --border-strong: #d1cfc2;
+  --border: rgba(17, 17, 16, 0.08);
+  --border-strong: rgba(17, 17, 16, 0.16);
 
-  --grid-line: rgba(0, 0, 0, 0.05);
-  --shadow-color: rgba(0, 0, 0, 0.08);
+  --grid-line: rgba(17, 17, 16, 0.04);
+  --shadow-color: rgba(17, 17, 16, 0.08);
 
-  /* Chartreuse accent — pairs with dark text, not white. */
-  --accent: #d7f24c;
-  --accent-fg: #14150f;
-  --accent-soft: rgba(215, 242, 76, 0.22);
+  --accent: #111110;
+  --accent-fg: #ffffff;
+  --accent-soft: rgba(142, 166, 144, 0.22);
 
   --danger: #dc2626;
   --success: #16a34a;
 
-  --radius: 16px;
-  --nav-height: 60px;
+  --radius: 20px;
+  --nav-height: 58px;
 }
 
 [data-theme="dark"] {
   --bg: #0b0b0a;
-  --bg-elevated: #171714;
-  --bg-sunken: #101010;
-  --bg-inset: #1d1d19;
+  --bg-elevated: #151517;
+  --bg-sunken: #1c1c1f;
+  --bg-inset: #19191b;
 
-  --fg: #f7f6f1;
-  --fg-muted: #a7a69d;
-  --fg-subtle: #737268;
+  --fg: #f4f4f2;
+  --fg-muted: #a1a098;
+  --fg-subtle: #706f68;
 
-  --border: #2b2b26;
-  --border-strong: #403f38;
+  --border: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
 
   --grid-line: rgba(255, 255, 255, 0.04);
   --shadow-color: rgba(0, 0, 0, 0.5);
 
-  /* Same lime — it reads as a brand colour, not a light-mode-only choice. */
-  --accent-fg: #14150f;
+  --accent: #f4f4f2;
+  --accent-fg: #111110;
+  --accent-soft: rgba(142, 166, 144, 0.2);
 }
 
 @theme inline {
@@ -167,15 +166,13 @@ body {
     align-items: center;
     justify-content: center;
     gap: 0.5rem;
-    border-radius: 10px;
-    font-family: var(--font-jbmono), ui-monospace, SFMono-Regular, Menlo, monospace;
+    border-radius: 9999px;
     font-size: 0.75rem;
-    font-weight: 600;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    padding: 0.75rem 1.25rem;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+    padding: 0.6rem 1.2rem;
     transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease,
-      opacity 0.15s ease;
+      opacity 0.15s ease, transform 0.12s ease;
     cursor: pointer;
     white-space: nowrap;
   }

@@ -13,6 +13,7 @@ import {
   Moon,
   Palette,
   Plus,
+  Puzzle,
   RefreshCw,
   Shield,
   Sun,
@@ -21,6 +22,7 @@ import {
   X,
 } from "lucide-react";
 import Nav from "@/app/components/Nav";
+import { AddonsPanel } from "@/app/components/AddonsPanel";
 import ConnectPanel from "@/app/components/ConnectPanel";
 import FolderPicker from "@/app/components/FolderPicker";
 import { Switch } from "@/app/components/ui/switch";
@@ -61,6 +63,7 @@ interface Settings {
 }
 
 const TABS = [
+  { id: "addons", label: "Addons", icon: Puzzle },
   { id: "library", label: "Library", icon: FolderPlus },
   { id: "network", label: "Network", icon: Wifi },
   { id: "playback", label: "Playback", icon: Monitor },
@@ -189,7 +192,7 @@ function Choice<T extends string>({
  * ------------------------------------------------------------------ */
 
 export default function ConfigPage() {
-  const [tab, setTab] = useState<TabId>("library");
+  const [tab, setTab] = useState<TabId>("addons");
   const [settings, setSettings] = useState<Settings | null>(null);
   const [dirStatus, setDirStatus] = useState<{ path: string; exists: boolean }[]>([]);
   const [stats, setStats] = useState<LibraryStats | null>(null);
@@ -373,6 +376,7 @@ export default function ConfigPage() {
         </Tabs>
 
         <div className="space-y-5">
+          {tab === "addons" && <AddonsPanel />}
           {tab === "library" && (
             <LibraryTab
               settings={settings}

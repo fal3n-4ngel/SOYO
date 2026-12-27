@@ -1,16 +1,30 @@
 import { NextRequest, NextResponse } from "next/server";
-import { getTorrent } from "@/app/lib/torrentEngine";
+import { addTorrent, getTorrent } from "@/app/lib/torrentEngine";
 
 export const dynamic = "force-dynamic";
+
+const VIDEO_EXT_RE = /\.(mp4|mkv|webm|avi|mov|m4v)$/i;
 
 export async function GET(request: NextRequest) {
   try {
     const { searchParams } = new URL(request.url);
-    const hash = searchParams.get("hash");
-    const fileIndex = parseInt(searchParams.get("file") || "0", 10);
+    let hash = searchParams.get("hash");
+    const magnet = searchParams.get("magnet");
+    const epParam = searchParams.get("ep");
+    const fileIndexParam = searchParams.get("file");
+
+    if (!hash && magnet) {
+      const m = /btih:([a-fA-F0-9]{40}|[a-zA-Z2-7]{32})/i.exec(magnet);
+      if (m) hash = m[1];
+      let existing = hash ? await getTorrent(hash) : null;
+      if (!existing || !existing.files || existing.files.length === 0) {
+        const added = await addTorrent(magnet);
+        hash = added.infoHash;
+      }
+    }
 
     if (!hash) {
-      return NextResponse.json({ error: "Torrent info hash is required" }, { status: 400 });
+      return NextResponse.json({ error: "Torrent info hash or magnet is required" }, { status: 400 });
     }
 
     const torrent = await getTorrent(hash);
@@ -18,10 +32,23 @@ export async function GET(request: NextRequest) {
       return NextResponse.json({ error: "Torrent not found or metadata not loaded" }, { status: 404 });
     }
 
-    // Pick requested video file or default to largest file
-    let file = torrent.files[fileIndex];
+    let file: any = null;
+    if (fileIndexParam !== null) {
+      file = torrent.files[parseInt(fileIndexParam, 10)];
+    }
+
+    if (!file && epParam) {
+      const epNum = parseInt(epParam, 10);
+      const pad = String(epNum).padStart(2, "0");
+      const epRegex = new RegExp(`(?:e0*${epNum}|\\b0*${epNum}\\b|\\s-\\s*${pad})`, "i");
+      const videoFiles = torrent.files.filter((f: any) => VIDEO_EXT_RE.test(f.name));
+      file = videoFiles.find((f: any) => epRegex.test(f.name)) || videoFiles[epNum - 1];
+    }
+
     if (!file) {
-      file = torrent.files.reduce((max: any, f: any) => (f.length > max.length ? f : max), torrent.files[0]);
+      const videoFiles = torrent.files.filter((f: any) => VIDEO_EXT_RE.test(f.name));
+      const pool = videoFiles.length > 0 ? videoFiles : torrent.files;
+      file = pool.reduce((max: any, f: any) => (f.length > max.length ? f : max), pool[0]);
     }
 
     const fileSize = file.length;

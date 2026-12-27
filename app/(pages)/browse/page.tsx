@@ -19,6 +19,7 @@ import MovieCard from "@/app/components/MovieCard";
 import MediaRail from "@/app/components/MediaRail";
 import PinModal from "@/app/components/PinModal";
 import DynamicThumbnail from "@/app/components/DynamicThumbnail";
+import { VaultLibrarySection } from "@/app/components/VaultLibrarySection";
 import {
   formatBytes,
   formatDuration,
@@ -403,6 +404,8 @@ function BrowseContent() {
             ))}
           </div>
         )}
+
+        <VaultLibrarySection />
       </main>
     </div>
   );

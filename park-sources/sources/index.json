@@ -1,0 +1,1044 @@
+{
+  "name": "HentaiPark 官方源",
+  "apiVersion": 2,
+  "retiredStoreFields": {"pica": [["credentials", "password"], ["credentials", "email"], ["name"]]},
+  "sources": [
+    {
+      "key": "chub",
+      "name": "Chub AI",
+      "version": "0.0.4",
+      "minAppVersion": "0.14.0",
+      "type": "tavern",
+      "category": "tavern",
+      "file": "chub.js",
+      "description": "角色卡与世界书"
+    },
+    {
+      "key": "character_tavern",
+      "name": "Character Tavern",
+      "version": "0.0.4",
+      "minAppVersion": "0.14.0",
+      "type": "tavern",
+      "category": "tavern",
+      "file": "character_tavern.js",
+      "description": "角色卡"
+    },
+    {
+      "key": "risu_realm",
+      "name": "RisuRealm",
+      "version": "0.0.7",
+      "minAppVersion": "0.14.0",
+      "type": "tavern",
+      "category": "tavern",
+      "file": "risu_realm.js",
+      "description": "匿名角色卡与世界书"
+    },
+    {
+      "key": "hentaiasmr",
+      "name": "Hentai ASMR",
+      "version": "0.0.6",
+      "minAppVersion": "0.13.6",
+      "type": "voice",
+      "category": "asmr",
+      "file": "hentaiasmr.js",
+      "description": "中文配音与汉化同人音声，支持多轨字幕"
+    },
+    {
+      "key": "asmrhoney",
+      "name": "ASMRHoney",
+      "version": "0.0.5",
+      "minAppVersion": "0.13.6",
+      "type": "voice",
+      "category": "asmr",
+      "file": "asmrhoney.js",
+      "description": "中文与多语 ASMR 音视频，支持创作者和标签筛选"
+    },
+    {
+      "key": "literotica_audio",
+      "name": "Literotica Audio",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "voice",
+      "category": "asmr",
+      "file": "literotica_audio.js",
+      "description": "英语原创音声与有声故事，支持排行和搜索"
+    },
+    {
+      "key": "jasmr",
+      "name": "JASMR",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "voice",
+      "category": "asmr",
+      "file": "jasmr.js",
+      "description": "日语同人音声与视频，外挂字幕暂不可用"
+    },
+    {
+      "key": "asmrgay",
+      "name": "ASMR Gay",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.3",
+      "type": "voice",
+      "category": "asmr",
+      "file": "asmrgay.js",
+      "description": "中文及汉化音声归档，支持多层目录与搜索"
+    },
+    {
+      "key": "asmrmoon",
+      "name": "ASMR Moon",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.3",
+      "type": "voice",
+      "category": "asmr",
+      "file": "asmrmoon.js",
+      "description": "中文、日韩与英语音声归档，支持多层目录与搜索"
+    },
+    {
+      "key": "eroasmr",
+      "name": "EroASMR",
+      "version": "0.0.5",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "asmr",
+      "file": "eroasmr.js",
+      "description": "真人 ASMR 视频，支持浏览和搜索"
+    },
+    {
+      "key": "feedheiliao",
+      "name": "黑料网",
+      "version": "0.0.16",
+      "type": "article",
+      "category": "feed",
+      "file": "feedheiliao.js",
+      "description": "吃瓜图文，支持分类、标签、搜索与视频",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "feedmrds",
+      "name": "每日大赛",
+      "version": "0.0.16",
+      "type": "article",
+      "category": "feed",
+      "file": "feedmrds.js",
+      "description": "吃瓜图文，支持分类、标签、搜索与视频",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "feed51cg",
+      "name": "51吃瓜网",
+      "version": "0.0.16",
+      "type": "article",
+      "category": "feed",
+      "file": "feed51cg.js",
+      "description": "吃瓜图文，支持分类、标签、搜索与视频",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "pixibb",
+      "name": "PixiBB",
+      "version": "0.0.12",
+      "type": "comic",
+      "category": "gallery",
+      "file": "pixibb.js",
+      "description": "Cosplay 与写真图集，支持推荐、分类与搜索",
+      "minAppVersion": "0.9.2"
+    },
+    {
+      "key": "xiuren",
+      "name": "秀人网",
+      "version": "0.0.11",
+      "type": "comic",
+      "category": "gallery",
+      "file": "xiuren.js",
+      "description": "工作室写真图集，支持热门、模特搜索与整套阅读",
+      "minAppVersion": "0.9.2"
+    },
+    {
+      "key": "pornpics",
+      "name": "PornPics",
+      "version": "0.0.13",
+      "type": "comic",
+      "category": "gallery",
+      "file": "pornpics.js",
+      "description": "国际写真图集，支持评分榜、热门、搜索与整套原图阅读",
+      "minAppVersion": "0.9.2"
+    },
+    {
+      "key": "cosplaytele",
+      "name": "CosplayTele",
+      "version": "0.0.8",
+      "type": "comic",
+      "category": "gallery",
+      "file": "cosplaytele.js",
+      "description": "Cosplay 写真图集，支持热门、角色搜索与整套阅读",
+      "minAppVersion": "0.9.2"
+    },
+    {
+      "key": "nudecosplay",
+      "name": "NudeCosplay",
+      "version": "0.0.8",
+      "type": "comic",
+      "category": "gallery",
+      "file": "nudecosplay.js",
+      "description": "Cosplay 写真图集，支持总热门、月热门与周热门",
+      "minAppVersion": "0.9.2"
+    },
+    {
+      "key": "danbooru",
+      "name": "Danbooru",
+      "version": "0.0.10",
+      "type": "comic",
+      "category": "illustration",
+      "file": "danbooru.js",
+      "description": "二次元图片图集，保留站内安全、擦边与 R18 分级",
+      "minAppVersion": "0.10.5"
+    },
+    {
+      "key": "yandere",
+      "name": "yande.re",
+      "version": "0.0.12",
+      "type": "comic",
+      "category": "illustration",
+      "file": "yandere.js",
+      "description": "成人插画图库，支持评分排序、搜索与原图",
+      "minAppVersion": "0.10.5"
+    },
+    {
+      "key": "gelbooru",
+      "name": "Gelbooru",
+      "version": "0.0.13",
+      "type": "comic",
+      "category": "illustration",
+      "file": "gelbooru.js",
+      "description": "成人美图画廊，支持评分排序、搜索与原图",
+      "minAppVersion": "0.10.5"
+    },
+    {
+      "key": "ehentai",
+      "name": "E-Hentai",
+      "version": "0.0.28",
+      "type": "comic",
+      "category": "doujin",
+      "file": "ehentai.js",
+      "description": "历史最悠久的画廊站，标签体系完善；登录后可切换里站 ExHentai",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "jm",
+      "name": "禁漫天堂",
+      "version": "0.0.24",
+      "type": "comic",
+      "category": "doujin",
+      "file": "jm.js",
+      "description": "中文本子与韩漫资源丰富，支持连载分话、自动切换线路与图片还原",
+      "minAppVersion": "0.9.2"
+    },
+    {
+      "key": "nhentai",
+      "name": "nhentai",
+      "version": "0.0.15",
+      "type": "comic",
+      "category": "doujin",
+      "file": "nhentai.js",
+      "description": "海量同人志，官方 API，支持标签语法与语言过滤",
+      "minAppVersion": "0.10.5"
+    },
+    {
+      "key": "wnacg",
+      "name": "绅士漫画",
+      "version": "0.0.10",
+      "type": "comic",
+      "category": "doujin",
+      "file": "wnacg.js",
+      "description": "汉化漫画与图集，支持多话合集和自动切换线路",
+      "minAppVersion": "0.9.2"
+    },
+    {
+      "key": "pica",
+      "name": "哔咔漫画",
+      "version": "0.0.18",
+      "type": "comic",
+      "category": "doujin",
+      "file": "pica.js",
+      "description": "分区丰富的老牌漫画社区，支持多话连载（需要账号）",
+      "minAppVersion": "0.9.2"
+    },
+    {
+      "key": "hanime1",
+      "name": "Hanime1",
+      "version": "0.0.15",
+      "type": "video",
+      "category": "anime",
+      "file": "hanime1.js",
+      "description": "里番、泡面番与 3D 动画，支持多清晰度在线播放与下载",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "hanime",
+      "name": "Hanime.tv",
+      "version": "0.0.11",
+      "type": "video",
+      "category": "anime",
+      "file": "hanime.js",
+      "description": "里番目录、排行与搜索；支持应用内多清晰度播放",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "rule34video",
+      "name": "Rule34Video",
+      "version": "0.0.14",
+      "type": "video",
+      "category": "anime",
+      "file": "rule34video.js",
+      "description": "同人动画与游戏角色短片，支持评分榜、搜索和多清晰度 MP4",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "iwara",
+      "name": "Iwara",
+      "version": "0.0.8",
+      "type": "video",
+      "category": "anime",
+      "file": "iwara.js",
+      "description": "动画与创作视频，支持搜索、分级与多清晰度播放",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "hentaihaven",
+      "name": "HentaiHaven",
+      "version": "0.0.6",
+      "type": "video",
+      "category": "anime",
+      "file": "hentaihaven.js",
+      "description": "里番目录、搜索与 HLS 播放",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "missav",
+      "name": "MissAV",
+      "version": "0.0.17",
+      "type": "video",
+      "category": "jav",
+      "file": "missav.js",
+      "description": "真人成人视频，支持多清晰度播放与安卓离线下载",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "jable",
+      "name": "JableTV",
+      "version": "0.0.12",
+      "type": "video",
+      "category": "jav",
+      "file": "jable.js",
+      "description": "JAV 视频，支持热门、搜索与 HLS 播放",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "av123",
+      "name": "123AV",
+      "version": "0.0.17",
+      "type": "video",
+      "category": "jav",
+      "file": "av123.js",
+      "description": "JAV 视频，支持推荐、热门、搜索与 HLS 播放",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "supjav",
+      "name": "SupJav",
+      "version": "0.0.14",
+      "type": "video",
+      "category": "jav",
+      "file": "supjav.js",
+      "description": "JAV 视频，支持热门、搜索与多线路播放",
+      "minAppVersion": "0.9.2"
+    },
+    {
+      "key": "pornhub",
+      "name": "Pornhub",
+      "version": "0.0.17",
+      "type": "video",
+      "category": "adult",
+      "file": "pornhub.js",
+      "description": "综合成人视频，支持推荐、搜索和多清晰度播放",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "xvideos",
+      "name": "XVideos",
+      "version": "0.0.14",
+      "type": "video",
+      "category": "adult",
+      "file": "xvideos.js",
+      "description": "综合成人视频，支持排行、搜索和高清播放",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "xhamster",
+      "name": "xHamster",
+      "version": "0.0.4",
+      "type": "video",
+      "category": "adult",
+      "file": "xhamster.js",
+      "description": "综合成人视频，支持推荐、搜索和多清晰度播放",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "porn91",
+      "name": "91视频",
+      "version": "0.0.18",
+      "type": "video",
+      "category": "adult",
+      "file": "porn91.js",
+      "description": "成人视频社区，支持推荐、搜索和原画播放",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "spankbang",
+      "name": "SpankBang",
+      "version": "0.0.16",
+      "type": "video",
+      "category": "adult",
+      "file": "spankbang.js",
+      "description": "综合成人视频，支持推荐、搜索与多清晰度MP4；可能需浏览器确认",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "eporner",
+      "name": "Eporner",
+      "version": "0.0.13",
+      "type": "video",
+      "category": "adult",
+      "file": "eporner.js",
+      "description": "成人视频目录、搜索与多清晰度 MP4",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "thumbzilla",
+      "name": "Thumbzilla",
+      "version": "0.0.13",
+      "type": "video",
+      "category": "adult",
+      "file": "thumbzilla.js",
+      "description": "成人视频，支持热门、搜索和多清晰度 MP4 播放",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "ixxx",
+      "name": "iXXX",
+      "version": "0.0.22",
+      "type": "video",
+      "category": "adult",
+      "file": "ixxx.js",
+      "description": "综合成人视频搜索，常见来源优先原生播放，其他来源使用网页播放",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "tubesafari",
+      "name": "TubeSafari",
+      "version": "0.0.12",
+      "type": "video",
+      "category": "adult",
+      "file": "tubesafari.js",
+      "description": "综合成人视频搜索，常见来源优先原生播放，其他来源使用网页播放",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "rouvideo",
+      "name": "肉视频",
+      "version": "0.0.5",
+      "type": "video",
+      "category": "adult",
+      "file": "rouvideo.js",
+      "description": "成人视频库，支持分类、搜索与原生 HLS 播放",
+      "minAppVersion": "0.9.2"
+    },
+    {
+      "key": "tikporn",
+      "name": "Tik.porn",
+      "version": "0.0.12",
+      "type": "video",
+      "category": "shortvideo",
+      "file": "tikporn.js",
+      "description": "竖屏短视频推荐，支持连续播放和搜索",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "fyptt",
+      "name": "Fyptt",
+      "version": "0.0.9",
+      "type": "video",
+      "category": "shortvideo",
+      "file": "fyptt.js",
+      "description": "竖屏短视频，支持连续播放和搜索",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "soop_shortvideo",
+      "name": "SOOP 短视频",
+      "version": "0.0.9",
+      "type": "video",
+      "category": "shortvideo",
+      "file": "soop_shortvideo.js",
+      "description": "韩国性感舞蹈与比基尼短视频，按原站标签筛选",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "shorties",
+      "name": "Pornhub Shorties",
+      "version": "0.0.10",
+      "type": "video",
+      "category": "shortvideo",
+      "file": "shorties.js",
+      "description": "竖屏短视频推荐，上下滑动连续播放",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "swag_shortvideo",
+      "name": "SWAG 短视频",
+      "version": "0.0.8",
+      "type": "video",
+      "category": "shortvideo",
+      "file": "swag_shortvideo.js",
+      "description": "台湾与日本成人短视频，支持原生播放",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "popkontv_shortvideo",
+      "name": "PopkonTV 短视频",
+      "version": "0.0.6",
+      "type": "video",
+      "category": "shortvideo",
+      "file": "popkontv_shortvideo.js",
+      "description": "韩国主播短视频，支持推荐、分页与 MP4 播放",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "redgifs",
+      "name": "RedGifs",
+      "version": "0.0.8",
+      "type": "video",
+      "category": "shortvideo",
+      "file": "redgifs.js",
+      "description": "短视频热门、搜索与 MP4 播放",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "fansly",
+      "name": "Fansly",
+      "version": "0.0.16",
+      "type": "video",
+      "category": "shortvideo",
+      "file": "fansly.js",
+      "description": "匿名可看公开短视频；敏感内容需登录",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "huangdou",
+      "name": "黄豆短剧",
+      "version": "0.0.14",
+      "type": "video",
+      "category": "aiDrama",
+      "file": "huangdou.js",
+      "description": "AI短剧与漫剧，支持分类、排行、搜索和分集播放",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "drama91",
+      "name": "91短剧",
+      "version": "0.0.14",
+      "type": "video",
+      "category": "aiDrama",
+      "file": "drama91.js",
+      "description": "AI短剧、漫剧与视频，支持推荐、分类、搜索和分集播放",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "huangguo",
+      "name": "黄果短剧",
+      "version": "0.0.17",
+      "type": "video",
+      "category": "aiDrama",
+      "file": "huangguo.js",
+      "description": "AI短剧与漫剧，支持分类、排行、搜索和分集播放",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "rouvideo-drama",
+      "name": "肉视频短剧",
+      "version": "0.0.5",
+      "type": "video",
+      "category": "aiDrama",
+      "file": "rouvideo-drama.js",
+      "description": "AI短剧，支持推荐、搜索和分集播放",
+      "minAppVersion": "0.9.2"
+    },
+    {
+      "key": "koreanbj_recording",
+      "name": "KoreanBJ.club 录播",
+      "version": "0.0.11",
+      "type": "video",
+      "category": "recording",
+      "file": "koreanbj_recording.js",
+      "description": "韩国主播录播，支持热门、分页、搜索与原生播放",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "soop_recording",
+      "name": "SOOP 录播",
+      "version": "0.0.9",
+      "type": "video",
+      "category": "recording",
+      "file": "soop_recording.js",
+      "description": "韩国性感舞蹈与比基尼录播，按原站标签筛选",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "popkontv_recording",
+      "name": "PopkonTV 录播",
+      "version": "0.0.6",
+      "type": "video",
+      "category": "recording",
+      "file": "popkontv_recording.js",
+      "description": "韩国主播录播，支持推荐、分页与 MP4 播放",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "camwhoresbay_recording",
+      "name": "CamwhoresBay 亚洲录播",
+      "version": "0.0.6",
+      "type": "video",
+      "category": "recording",
+      "file": "camwhoresbay_recording.js",
+      "description": "韩国、日本与中国主播录播，支持搜索和 MP4 播放",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "stripchat_asia",
+      "name": "Stripchat 亚洲直播",
+      "version": "0.0.8",
+      "type": "video",
+      "category": "live",
+      "file": "stripchat_asia.js",
+      "description": "中国与亚洲公开直播间",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "cam4",
+      "name": "CAM4",
+      "version": "0.0.10",
+      "type": "video",
+      "category": "live",
+      "file": "cam4.js",
+      "description": "公开直播间",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "soop",
+      "name": "SOOP",
+      "version": "0.0.7",
+      "type": "video",
+      "category": "live",
+      "file": "soop.js",
+      "description": "韩国性感舞蹈与比基尼直播，按原站标签筛选",
+      "minAppVersion": "0.9.2"
+    },
+    {
+      "key": "xlovecam",
+      "name": "XloveCam",
+      "version": "0.0.10",
+      "type": "video",
+      "category": "live",
+      "file": "xlovecam.js",
+      "description": "公开直播间",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "sinparty",
+      "name": "SinParty",
+      "version": "0.0.7",
+      "type": "video",
+      "category": "live",
+      "file": "sinparty.js",
+      "description": "自营公开直播间",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "pixiv",
+      "name": "Pixiv",
+      "version": "0.0.16",
+      "type": "comic",
+      "category": "other",
+      "file": "pixiv.js",
+      "description": "插画与漫画社区，支持个性化推荐、排行、搜索和多页原图阅读",
+      "minAppVersion": "0.9.2"
+    },
+    {
+      "key": "reddit",
+      "name": "红迪",
+      "version": "0.0.18",
+      "type": "comic",
+      "category": "other",
+      "file": "reddit.js",
+      "description": "创作社区推荐、r/社区浏览与已加入社区",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "x",
+      "name": "推特（X）",
+      "version": "0.0.29",
+      "type": "video",
+      "category": "other",
+      "file": "x.js",
+      "description": "登录后浏览推荐、关注博主与查看已关注列表",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "myfans",
+      "name": "myfans.jp",
+      "version": "0.0.15",
+      "type": "comic",
+      "category": "other",
+      "file": "myfans.js",
+      "description": "创作者订阅，公开图片、视频及视频预览",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "fanbox",
+      "name": "pixivFANBOX",
+      "version": "0.0.8",
+      "type": "comic",
+      "category": "other",
+      "file": "fanbox.js",
+      "description": "创作者订阅，公开目录与封面预览",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "telegram",
+      "name": "电报",
+      "version": "0.0.13",
+      "type": "video",
+      "category": "other",
+      "file": "telegram.js",
+      "description": "频道订阅，公开预览与已有授权会话访问",
+      "minAppVersion": "0.9.2"
+    },
+    {
+      "key": "google_lens",
+      "name": "谷歌智能镜头",
+      "version": "0.0.14",
+      "type": "comic",
+      "category": "other",
+      "reverseSearchCategory": "general",
+      "file": "google_lens.js",
+      "description": "综合图片反搜，使用整张图片查找出处",
+      "minAppVersion": "0.9.2"
+    },
+    {
+      "key": "yandex",
+      "name": "Yandex",
+      "version": "0.0.3",
+      "type": "comic",
+      "category": "other",
+      "reverseSearchCategory": "general",
+      "file": "yandex.js",
+      "description": "通用图片反搜；可查找网页出处与相似图片",
+      "minAppVersion": "0.9.2"
+    },
+    {
+      "key": "baidu",
+      "name": "百度",
+      "version": "0.0.9",
+      "type": "comic",
+      "category": "other",
+      "reverseSearchCategory": "general",
+      "file": "baidu.js",
+      "description": "通用图片反搜；结果覆盖取决于百度识图索引",
+      "minAppVersion": "0.9.2"
+    },
+    {
+      "key": "trace_moe",
+      "name": "trace.moe",
+      "version": "0.0.5",
+      "type": "comic",
+      "category": "other",
+      "reverseSearchCategory": "anime",
+      "file": "trace_moe.js",
+      "description": "动画截图定位作品、集数与时间点；免费额度有限",
+      "minAppVersion": "0.9.2"
+    },
+    {
+      "key": "anime_trace",
+      "name": "AnimeTrace",
+      "version": "0.0.4",
+      "type": "comic",
+      "category": "other",
+      "reverseSearchCategory": "anime",
+      "file": "anime_trace.js",
+      "description": "识别动画与 Galgame 角色及作品；候选结果需核对",
+      "minAppVersion": "0.9.2"
+    },
+    {
+      "key": "iqdb",
+      "name": "IQDB",
+      "version": "0.0.4",
+      "type": "comic",
+      "category": "other",
+      "reverseSearchCategory": "gallery",
+      "file": "iqdb.js",
+      "description": "插画出处反搜；高峰期可能需要排队",
+      "minAppVersion": "0.9.2"
+    },
+    {
+      "key": "ehentai_reverse",
+      "name": "E-Hentai",
+      "version": "0.0.5",
+      "type": "comic",
+      "category": "other",
+      "reverseSearchCategory": "gallery",
+      "file": "ehentai_reverse.js",
+      "description": "成人画廊图片反搜；返回匹配画廊与原站标签",
+      "minAppVersion": "0.9.2"
+    },
+    {
+      "key": "avscan",
+      "name": "AVScan",
+      "version": "0.0.4",
+      "type": "comic",
+      "category": "other",
+      "reverseSearchCategory": "jav",
+      "file": "avscan.js",
+      "description": "JAV 截图查番号；显示候选和相关图片，限个人非商业使用",
+      "minAppVersion": "0.9.2"
+    },
+    {
+      "key": "cool18",
+      "name": "禁忌书屋",
+      "description": "禁忌书屋小说版，支持精华、热帖、搜索与正文阅读",
+      "version": "0.0.13",
+      "type": "novel",
+      "category": "novel",
+      "file": "cool18.js",
+      "minAppVersion": "0.9.2"
+    },
+    {
+      "key": "book18",
+      "name": "色文网",
+      "description": "中文长篇与短篇小说，支持推荐、搜索、目录和正文阅读",
+      "version": "0.0.13",
+      "type": "novel",
+      "category": "novel",
+      "file": "book18.js",
+      "minAppVersion": "0.9.2"
+    },
+    {
+      "key": "canovel",
+      "name": "CA情色小说",
+      "description": "中文短篇与分篇小说，支持搜索和正文阅读",
+      "version": "0.0.12",
+      "type": "novel",
+      "category": "novel",
+      "file": "canovel.js",
+      "minAppVersion": "0.9.2"
+    },
+    {
+      "key": "story69",
+      "name": "69成人小说网",
+      "version": "0.0.10",
+      "type": "novel",
+      "category": "novel",
+      "file": "story69.js",
+      "description": "中文短篇小说，支持最新与分类阅读；站点无有效搜索",
+      "minAppVersion": "0.9.2"
+    },
+    {
+      "key": "literotica",
+      "name": "Literotica",
+      "description": "英文小说与系列故事，支持排行、搜索和完整正文分页",
+      "version": "0.0.14",
+      "type": "novel",
+      "category": "novel",
+      "file": "literotica.js",
+      "minAppVersion": "0.9.2"
+    },
+    {
+      "key": "lushstories",
+      "name": "Lush Stories",
+      "description": "英文小说社区，支持推荐、搜索与正文阅读",
+      "version": "0.0.10",
+      "type": "novel",
+      "category": "novel",
+      "file": "lushstories.js",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "storiesonline",
+      "name": "StoriesOnline",
+      "description": "英文长短篇与连载小说，支持推荐、搜索与章节目录；部分正文需要登录",
+      "version": "0.0.10",
+      "type": "novel",
+      "category": "novel",
+      "file": "storiesonline.js",
+      "minAppVersion": "0.9.2"
+    },
+    {
+      "key": "itchio",
+      "name": "itch.io",
+      "version": "0.0.5",
+      "type": "game",
+      "category": "onlineGame",
+      "file": "itchio.js",
+      "description": "独立网页游戏，支持语言和标签浏览",
+      "minAppVersion": "0.13.2"
+    },
+    {
+      "key": "gamcore",
+      "name": "Gamcore",
+      "version": "0.0.3",
+      "type": "game",
+      "category": "onlineGame",
+      "file": "gamcore.js",
+      "description": "在线 HTML 与 Flash 游戏，支持分类和搜索",
+      "minAppVersion": "0.13.0"
+    },
+    {
+      "key": "kungal",
+      "name": "鲲 Galgame",
+      "version": "0.0.11",
+      "type": "game",
+      "category": "game",
+      "file": "kungal.js",
+      "description": "游戏排行、搜索及社区分享资源",
+      "minAppVersion": "0.9.2"
+    },
+    {
+      "key": "galgamex",
+      "name": "GalgameX",
+      "version": "0.0.18",
+      "type": "game",
+      "category": "game",
+      "file": "galgamex.js",
+      "description": "游戏目录、版本资源与直链和网盘渠道",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "shuishi",
+      "name": "睡时游戏站",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "game",
+      "category": "game",
+      "file": "shuishi.js",
+      "description": "游戏资源推荐、更新与搜索；下载需在原站完成验证"
+    },
+    {
+      "key": "cycg",
+      "name": "次元茶馆",
+      "version": "0.0.14",
+      "type": "game",
+      "category": "game",
+      "file": "cycg.js",
+      "description": "社区游戏分享，登录后按需回复解锁网盘资源",
+      "minAppVersion": "0.13.6"
+    },
+    {
+      "key": "catalog-dlsite",
+      "name": "DLsite",
+      "version": "0.0.8",
+      "type": "comic",
+      "category": "doujin",
+      "file": "catalog-dlsite.js",
+      "description": "排行榜与作品资料",
+      "minAppVersion": "0.11.0",
+      "metadataOnly": true
+    },
+    {
+      "key": "catalog-toranoana",
+      "name": "虎之穴",
+      "version": "0.0.6",
+      "type": "comic",
+      "category": "doujin",
+      "file": "catalog-toranoana.js",
+      "description": "排行榜与作品资料",
+      "minAppVersion": "0.10.8",
+      "metadataOnly": true
+    },
+    {
+      "key": "catalog-fanza",
+      "name": "FANZA",
+      "version": "0.0.12",
+      "type": "video",
+      "category": "jav",
+      "file": "catalog-fanza.js",
+      "description": "排行榜与作品资料",
+      "minAppVersion": "0.11.0",
+      "metadataOnly": true
+    },
+    {
+      "key": "catalog-mgs",
+      "name": "MGStage",
+      "version": "0.0.9",
+      "type": "video",
+      "category": "jav",
+      "file": "catalog-mgs.js",
+      "description": "排行榜与作品资料",
+      "minAppVersion": "0.11.0",
+      "metadataOnly": true
+    },
+    {
+      "key": "catalog-fc2",
+      "name": "FC2",
+      "version": "0.0.14",
+      "type": "video",
+      "category": "jav",
+      "file": "catalog-fc2.js",
+      "description": "排行榜与作品资料",
+      "minAppVersion": "0.11.0",
+      "metadataOnly": true
+    },
+    {
+      "key": "catalog-studios",
+      "name": "无码厂商",
+      "version": "0.0.13",
+      "type": "video",
+      "category": "jav",
+      "file": "catalog-studios.js",
+      "description": "排行榜与作品资料",
+      "minAppVersion": "0.13.6",
+      "metadataOnly": true
+    },
+    {
+      "key": "catalog-javmenu",
+      "name": "JavMenu",
+      "version": "0.0.7",
+      "type": "video",
+      "category": "jav",
+      "file": "catalog-javmenu.js",
+      "description": "排行榜与作品资料",
+      "minAppVersion": "0.10.8",
+      "metadataOnly": true
+    },
+    {
+      "key": "metadata-javbus",
+      "name": "JavBus",
+      "version": "0.0.5",
+      "minAppVersion": "0.11.0",
+      "type": "video",
+      "category": "jav",
+      "file": "metadata-javbus.js",
+      "description": "作品资料与磁链",
+      "metadataOnly": true
+    },
+    {
+      "key": "metadata-javdb",
+      "name": "JavDB",
+      "version": "0.0.6",
+      "minAppVersion": "0.11.0",
+      "type": "video",
+      "category": "jav",
+      "file": "metadata-javdb.js",
+      "description": "作品资料与磁链",
+      "metadataOnly": true
+    }
+  ]
+}
