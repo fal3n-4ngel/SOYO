@@ -88,7 +88,7 @@ export function getSoyoDb(): DatabaseSync {
   );
   insertAddon.run("local", 1, now);
   insertAddon.run("torrent", 1, now);
-  insertAddon.run("yume", 1, now);
+  insertAddon.run("yume", 0, now);
   insertAddon.run("aniyomi", 1, now);
 
   // Seed default categories
