@@ -2,6 +2,8 @@ import type { Metadata, Viewport } from "next";
 import { Inter, JetBrains_Mono, Outfit } from "next/font/google";
 import "./globals.css";
 import ThemeScript from "./components/ThemeScript";
+import { MobileBottomNav } from "./components/MobileBottomNav";
+import { PwaInstallBanner } from "./components/PwaInstallBanner";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
 const jbMono = JetBrains_Mono({
@@ -52,8 +54,8 @@ export const viewport: Viewport = {
   initialScale: 1,
   viewportFit: "cover",
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f7f6f1" },
-    { media: "(prefers-color-scheme: dark)", color: "#0b0b0a" },
+    { media: "(prefers-color-scheme: light)", color: "#f2ebdc" },
+    { media: "(prefers-color-scheme: dark)", color: "#0c0c0e" },
   ],
 };
 
@@ -63,10 +65,12 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       <head>
         <ThemeScript />
       </head>
-      <body className={`${inter.variable} ${jbMono.variable} ${outfit.variable} font-sans antialiased`}>
+      <body className={`${inter.variable} ${jbMono.variable} ${outfit.variable} font-sans antialiased pb-20 md:pb-0`}>
         {/* Brand strip — a quiet constant across every page, adapts with the theme. */}
         <div aria-hidden className="fixed inset-x-0 top-0 z-[70] h-[3px] bg-fg" />
         {children}
+        <MobileBottomNav />
+        <PwaInstallBanner />
       </body>
     </html>
   );

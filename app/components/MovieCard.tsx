@@ -68,7 +68,7 @@ export default function MovieCard({
         href={`/stream/${encodeURIComponent(movie.name)}`}
         onMouseMove={handleMove}
         onMouseLeave={handleLeave}
-        className="block overflow-hidden rounded-xl border border-line bg-elevated hover:border-line-strong hover:shadow-xl tap-highlight-none"
+        className="block overflow-hidden rounded-2xl border border-line bg-elevated hover:border-line-strong hover:shadow-lg tap-highlight-none"
         style={{
           boxShadow: "0 1px 2px var(--shadow-color)",
           transition: "transform 0.15s ease-out, box-shadow 0.3s ease, border-color 0.3s ease",
@@ -125,7 +125,7 @@ export default function MovieCard({
                     </span>
                   )}
                   {parsed.resolution && (
-                    <span className="rounded bg-accent/20 px-1.5 py-0.5 text-accent-fg border border-accent/30 font-extrabold">
+                    <span className="rounded-full bg-fg px-2 py-0.5 text-bg font-semibold">
                       {parsed.resolution}
                     </span>
                   )}

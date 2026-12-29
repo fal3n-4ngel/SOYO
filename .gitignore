@@ -12,6 +12,8 @@
 # soyo user data — settings, watch history, generated artwork & uploaded avatars
 /db.json
 /db.json.*
+/data/
+/plugins/
 *.tmp
 /.soyo-thumbs/*
 /.soyo-torrents/*

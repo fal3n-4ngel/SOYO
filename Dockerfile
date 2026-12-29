@@ -1,5 +1,5 @@
-# Base image
-FROM node:20-alpine
+# Base image (Node 24 includes node:sqlite for Yume)
+FROM node:24-alpine
 
 # ffmpeg powers thumbnails, subtitle extraction and on-the-fly transcoding.
 # python3, make, and g++ are required for native module compilation (webtorrent, etc.)

@@ -7,6 +7,8 @@
     "build": "next build",
     "start": "next start -H 0.0.0.0 -p 3000",
     "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
     "allow-firewall": "powershell -ExecutionPolicy Bypass -File ./scripts/allow-firewall.ps1"
   },
   "dependencies": {
@@ -14,6 +16,7 @@
     "@radix-ui/react-switch": "^1.3.7",
     "@radix-ui/react-tabs": "^1.1.21",
     "@tailwindcss/postcss": "^4.3.3",
+    "adm-zip": "^0.6.1",
     "axios": "^1.19.0",
     "bonjour-service": "^1.4.4",
     "class-variance-authority": "^0.7.1",
@@ -21,6 +24,8 @@
     "fluent-ffmpeg": "^2.1.3",
     "framer-motion": "^13.0.0",
     "fs": "^0.0.1-security",
+    "hls.js": "^1.7.5",
+    "linkedom": "^0.18.15",
     "lucide-react": "^1.28.0",
     "next": "^16.3.0",
     "qrcode": "^1.5.4",
@@ -28,9 +33,11 @@
     "react-dom": "^19.2.8",
     "react-player": "^3.4.0",
     "tailwind-merge": "^3.6.0",
+    "tough-cookie": "^6.1.1",
     "webtorrent": "^3.0.21"
   },
   "devDependencies": {
+    "@types/adm-zip": "^0.5.8",
     "@types/fluent-ffmpeg": "^2.1.28",
     "@types/node": "^20",
     "@types/qrcode": "^1.5.6",
@@ -40,6 +47,7 @@
     "eslint-config-next": "14.2.15",
     "postcss": "^8",
     "tailwindcss": "^4.3.3",
+    "tsx": "^4.23.16",
     "typescript": "^5"
   }
 }
